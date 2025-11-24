@@ -1,25 +1,17 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import UserList from "./UserList";
 
+// Composant racine de l'application
+// Il se contente de rendre le composant `UserList`.
+// On garde `App` simple ici : toute la logique d'affichage
+// des utilisateurs est déléguée au composant `UserList`.
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <UserList />
     </div>
   );
 }
 
+// Export par défaut pour être utilisé dans `src/index.js`
 export default App;

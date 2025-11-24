@@ -1,0 +1,57 @@
+/* Titre principal */
+.stylish-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #2c3e50;
+}
+
+/* Carte utilisateur */
+.user-card {
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  background: #ffffff;
+}
+
+.user-card:hover {
+  transform: translateY(-10px);
+}
+
+/* Image arrondie */
+.user-image {
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Nom de l'utilisateur */
+.user-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #34495e;
+  text-align: center;
+}
+
+/* Infos utilisateur */
+.user-info {
+  margin: 5px 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Bouton */
+.view-btn {
+  width: 100%;
+  border: none;
+  background: #3498db;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.view-btn:hover {
+  background: #1d6fa5;
+}
